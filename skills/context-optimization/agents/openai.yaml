@@ -1,0 +1,14 @@
+interface:
+  display_name: Context Optimization
+  short_description: Select the evidence needed for the current decision
+  default_prompt: Use $context-optimization to select relevant evidence and solve
+    the task.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

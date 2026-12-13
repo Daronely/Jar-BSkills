@@ -1,0 +1,14 @@
+interface:
+  display_name: Web Design Guidelines
+  short_description: Audit web usability and accessibility against standards
+  default_prompt: Use $web-design-guidelines to audit this web interface against applicable
+    guidelines.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Website to HyperFrames
+  short_description: Turn website flows into editable product demo videos
+  default_prompt: Use $website-to-hyperframes to turn this website into a HyperFrames
+    walkthrough.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

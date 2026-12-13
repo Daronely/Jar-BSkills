@@ -1,0 +1,13 @@
+interface:
+  display_name: Remotion Render
+  short_description: Export and inspect video, audio and still frames
+  default_prompt: Use $remotion-render to render and verify this Remotion composition.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

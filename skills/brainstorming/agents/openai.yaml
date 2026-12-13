@@ -1,0 +1,14 @@
+interface:
+  display_name: Brainstorming
+  short_description: Compare practical ideas and design a small experiment
+  default_prompt: Use $brainstorming to explore viable approaches and recommend a
+    first experiment.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Canvas Design
+  short_description: Compose original posters and static visual artwork
+  default_prompt: Use $canvas-design to create a finished static composition for this
+    brief.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

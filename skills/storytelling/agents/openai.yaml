@@ -1,0 +1,13 @@
+interface:
+  display_name: Storytelling
+  short_description: Shape real experiences into memorable narratives
+  default_prompt: Use $storytelling to turn this material into a compelling story.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

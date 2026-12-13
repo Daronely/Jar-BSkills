@@ -1,0 +1,14 @@
+interface:
+  display_name: Context Compression
+  short_description: Condense long sessions into reliable handoff notes
+  default_prompt: Use $context-compression to compress this session into a resumable
+    handoff.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

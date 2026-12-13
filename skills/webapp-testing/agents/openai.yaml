@@ -1,0 +1,13 @@
+interface:
+  display_name: Webapp Testing
+  short_description: Exercise browser workflows with reliable Playwright checks
+  default_prompt: Use $webapp-testing to test this web app through its user interface.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

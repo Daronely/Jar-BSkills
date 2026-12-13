@@ -1,0 +1,14 @@
+interface:
+  display_name: Prompt Optimization
+  short_description: Rewrite prompts for clearer, testable results
+  default_prompt: Use $prompt-optimization to improve this prompt while preserving
+    its intent.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

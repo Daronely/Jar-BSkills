@@ -1,0 +1,14 @@
+interface:
+  display_name: UI UX Pro Max
+  short_description: Design product flows and reusable UI systems
+  default_prompt: Use $ui-ux-pro-max to design the core product flow and its design
+    system.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

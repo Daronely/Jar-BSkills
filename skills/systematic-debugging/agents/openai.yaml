@@ -1,0 +1,14 @@
+interface:
+  display_name: Systematic Debugging
+  short_description: Trace failures and verify targeted fixes
+  default_prompt: Use $systematic-debugging to investigate this failure and verify
+    the cause.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

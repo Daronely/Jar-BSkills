@@ -1,0 +1,14 @@
+interface:
+  display_name: Remotion Best Practices
+  short_description: Audit deterministic playback and React video performance
+  default_prompt: Use $remotion-best-practices to review this composition for frame
+    accuracy and reliability.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

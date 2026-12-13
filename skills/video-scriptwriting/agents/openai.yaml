@@ -1,0 +1,14 @@
+interface:
+  display_name: Video Scriptwriting
+  short_description: Plan timed narration, shots and on-screen text
+  default_prompt: Use $video-scriptwriting to write a timed video script and shot
+    list.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

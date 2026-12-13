@@ -1,0 +1,13 @@
+interface:
+  display_name: Liquid Glass
+  short_description: Build legible glass navigation on Apple platforms and web
+  default_prompt: Use $liquid-glass to design accessible glass controls for this interface.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

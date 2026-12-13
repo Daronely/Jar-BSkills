@@ -1,0 +1,13 @@
+interface:
+  display_name: GSAP
+  short_description: Implement responsive GSAP motion with clean teardown
+  default_prompt: Use $gsap to build maintainable GSAP animations for this interface.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

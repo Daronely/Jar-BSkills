@@ -1,0 +1,13 @@
+interface:
+  display_name: GH Fix CI
+  short_description: Diagnose GitHub Actions failures and verify repairs
+  default_prompt: Use $gh-fix-ci to investigate and fix failing GitHub Actions checks.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

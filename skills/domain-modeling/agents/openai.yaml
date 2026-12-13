@@ -1,0 +1,14 @@
+interface:
+  display_name: Domain Modeling
+  short_description: Model business rules, state transitions and consistency
+  default_prompt: Use $domain-modeling to model the domain and test its rules with
+    concrete scenarios.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

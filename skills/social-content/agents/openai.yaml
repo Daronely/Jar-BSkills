@@ -1,0 +1,13 @@
+interface:
+  display_name: Social Content
+  short_description: Adapt ideas into platform-native social posts
+  default_prompt: Use $social-content to turn my idea into a platform-ready post.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Context Window Management
+  short_description: Plan long tasks around available context and checkpoints
+  default_prompt: Use $context-window-management to manage context across this multi-stage
+    task.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+interface:
+  display_name: GitHub README
+  short_description: Create accurate, navigable GitHub project documentation
+  default_prompt: Use $github-readme to write a polished README based on this repository.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

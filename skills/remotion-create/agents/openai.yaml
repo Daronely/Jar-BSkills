@@ -1,0 +1,14 @@
+interface:
+  display_name: Remotion Create
+  short_description: Build editable React videos from a brief and assets
+  default_prompt: Use $remotion-create to create an editable Remotion video from this
+    brief.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

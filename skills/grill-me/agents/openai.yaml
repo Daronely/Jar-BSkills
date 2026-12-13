@@ -1,0 +1,13 @@
+interface:
+  display_name: Grill Me
+  short_description: Challenge a plan one decision at a time
+  default_prompt: Use $grill-me to challenge my plan one question at a time.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Codebase Design
+  short_description: Design module boundaries and incremental refactors
+  default_prompt: Use $codebase-design to evaluate this codebase and propose a maintainable
+    structure.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

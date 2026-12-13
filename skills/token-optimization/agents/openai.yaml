@@ -1,0 +1,14 @@
+interface:
+  display_name: Token Optimization
+  short_description: Reduce redundant context and output while preserving quality
+  default_prompt: Use $token-optimization to complete this task efficiently while
+    preserving scope and verification.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

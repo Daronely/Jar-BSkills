@@ -1,0 +1,13 @@
+interface:
+  display_name: Copywriting
+  short_description: Write clear product and conversion copy from evidence
+  default_prompt: Use $copywriting to write persuasive copy for my audience.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

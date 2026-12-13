@@ -1,0 +1,13 @@
+interface:
+  display_name: HyperFrames
+  short_description: Build editable HTML video projects and verify exports
+  default_prompt: Use $hyperframes to turn this brief into a HyperFrames video.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

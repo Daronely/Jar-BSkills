@@ -1,0 +1,13 @@
+interface:
+  display_name: Design QA
+  short_description: Compare rendered UI with designs and reproduce defects
+  default_prompt: Use $design-qa to check the implemented UI against its design.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

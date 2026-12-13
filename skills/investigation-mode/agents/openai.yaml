@@ -1,0 +1,14 @@
+interface:
+  display_name: Investigation Mode
+  short_description: Reconstruct incidents and test competing explanations
+  default_prompt: Use $investigation-mode to investigate this discrepancy and identify
+    what the evidence supports.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

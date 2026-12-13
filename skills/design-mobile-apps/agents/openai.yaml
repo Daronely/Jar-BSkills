@@ -1,0 +1,14 @@
+interface:
+  display_name: Design Mobile Apps
+  short_description: Design mobile flows for touch, keyboards and safe areas
+  default_prompt: Use $design-mobile-apps to design the mobile flow and its interaction
+    states.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

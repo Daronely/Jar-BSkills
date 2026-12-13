@@ -1,0 +1,13 @@
+interface:
+  display_name: Frontend Design
+  short_description: Build distinctive, responsive web interfaces
+  default_prompt: Use $frontend-design to build a responsive, working interface.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

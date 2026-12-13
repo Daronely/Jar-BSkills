@@ -1,0 +1,13 @@
+interface:
+  display_name: UI Taste
+  short_description: Refine visual hierarchy, typography and composition
+  default_prompt: Use $ui-taste to refine this interface’s visual hierarchy.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
