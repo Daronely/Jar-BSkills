@@ -1,14 +1,12 @@
-<div align="center">
+<h1 align="center">Jar-BSkills</h1>
 
-# Jar-BSkills
+<p align="center">40 reusable agent skills for software, design, video and writing.<br />Choose a task, inspect its instructions and copy just the folder you need.</p>
 
-**40 agent skills for building software, designing interfaces and telling the story behind a product.**
+<p align="center"><a href="#skill-directory">Browse all skills</a> &nbsp; · &nbsp; <a href="https://github.com/Daronely/Jar-BSkills/archive/refs/heads/main.zip">Download ZIP</a> &nbsp; · &nbsp; <a href="#persian">راهنمای فارسی</a></p>
 
-![Skills](https://img.shields.io/badge/skills-40-14b8a6?style=flat-square) ![Format](https://img.shields.io/badge/format-SKILL.md-6366f1?style=flat-square) ![Languages](https://img.shields.io/badge/prompts-English%20%2B%20Persian-334155?style=flat-square)
+<p align="center"><a href="docs/images/skill-files.png"><img src="docs/images/skill-files.png" width="720" alt="The instructions, interface metadata and icon for the github-readme skill" /></a></p>
 
-[Download all 40](https://github.com/Daronely/Jar-BSkills/archive/refs/heads/main.zip) · [Quick start](#quick-start) · [Skill directory](#skill-directory) · [راهنمای فارسی](#persian)
-
-</div>
+<p align="center"><sub>The actual contents of the <a href="skills/github-readme">github-readme</a> folder.</sub></p>
 
 ## Quick start
 
